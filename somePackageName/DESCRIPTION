@@ -1,0 +1,28 @@
+Package: somePackageName
+Title: The Title of the Package
+Version: 0.0.0.9000
+Authors@R:
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"))
+Description: The description of the package must contain one or more complete sentences.
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    MASS,
+    dplyr,
+    tibble,
+    Rcpp
+LinkingTo:
+    Rcpp
+Suggests:
+    shiny,
+    bslib,
+    bsicons,
+    plotly,
+    DT,
+    scales,
+    htmltools,
+    ggplot2,
+    gghalves
